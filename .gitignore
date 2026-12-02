@@ -1,0 +1,40 @@
+
+# Java compiled files
+*.class
+
+# Java build folders
+bin/
+out/
+target/
+build/
+
+# VS Code configuration
+.vscode/
+
+# IDE configuration files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Temporary and log files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Sensitive configuration files
+.env
+.env.*
+*.pem
+*.key
+
+# Generated student records - Day 4
+/Day4/students.txt
+
+# Node.js dependencies for future assignments
+node_modules/
