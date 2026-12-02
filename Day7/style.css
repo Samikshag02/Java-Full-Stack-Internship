@@ -1,0 +1,466 @@
+
+/* 1. Universal Selector and Box Model */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #25374b;
+    line-height: 1.6;
+}
+
+a {
+    color: #2563a0;
+}
+
+/* 2. Navigation Bar */
+
+.navbar {
+    background-color: #173657;
+    color: white;
+    padding: 18px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 24px;
+}
+
+.nav-links {
+    list-style: none;
+
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.nav-links a:hover {
+    background-color: #316da4;
+}
+
+/* 3. Personal Profile Header */
+
+.hero {
+    background: linear-gradient(
+        135deg, #173657, #316da4
+    );
+
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    object-position: 50% 30%;
+
+    
+
+    border-radius: 50%;
+    border: 5px solid white;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    margin-bottom: 8px;
+}
+
+/* 4. Buttons */
+
+.btn {
+    display: inline-block;
+
+    background-color: #173657;
+    color: white;
+
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #316da4;
+}
+
+.hero .btn {
+    background-color: white;
+    color: #173657;
+    margin-top: 15px;
+}
+
+.hero .btn:hover {
+    background-color: #dbeafe;
+}
+
+/* 5. Main Content and Sections */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 12px
+                rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+    color: #173657;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+/* 6. Flexbox Card Layout */
+
+.card-container {
+    display: flex;
+
+    justify-content: center;
+    align-items: stretch;
+
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: #f8fafc;
+
+    padding: 20px;
+    border: 1px solid #dbe4ee;
+    border-radius: 8px;
+
+    box-shadow: 0 3px 8px
+                rgba(0, 0, 0, 0.05);
+
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #173657;
+    margin-bottom: 10px;
+}
+
+.skill-card {
+    flex: 1 1 220px;
+    text-align: center;
+}
+
+.project-card {
+    flex: 1 1 250px;
+    border-top: 4px solid #316da4;
+}
+
+.technology {
+    color: #2563a0;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* 7. Registration Form Container */
+
+.form-container {
+    width: 90%;
+    max-width: 850px;
+
+    margin: 35px auto;
+    padding: 30px;
+
+    background-color: white;
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px
+                rgba(0, 0, 0, 0.1);
+}
+
+.form-container h1 {
+    text-align: center;
+    color: #173657;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* 8. Fieldsets and Form Fields */
+
+fieldset {
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+
+    padding: 20px;
+    margin-bottom: 20px;
+
+    min-width: 0;
+}
+
+legend {
+    color: #173657;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+    min-width: 0;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group > label,
+.field-label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* 9. Input Field Styling */
+
+input:not([type="radio"]):not([type="checkbox"]),
+select,
+textarea {
+    width: 100%;
+
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+
+    background-color: white;
+    color: #25374b;
+
+    font-family: inherit;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #316da4;
+    outline-offset: 1px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* 10. Radio Buttons and Checkboxes */
+
+.options {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #173657;
+}
+
+.terms {
+    margin: 20px 0;
+}
+
+/* 11. Register and Reset Buttons */
+
+.button-group {
+    display: flex;
+    gap: 15px;
+}
+
+.button-group button {
+    flex: 1;
+}
+
+.reset-btn {
+    background-color: #e2e8f0;
+    color: #173657;
+
+    border: none;
+    border-radius: 6px;
+
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.reset-btn:hover {
+    background-color: #cbd5e1;
+}
+
+/* 12. Student Records Table */
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+caption {
+    font-size: 20px;
+    font-weight: bold;
+    color: #173657;
+    margin-bottom: 15px;
+}
+
+th,
+td {
+    padding: 14px;
+    border: 1px solid #dbe4ee;
+    text-align: left;
+}
+
+th {
+    background-color: #173657;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f0f4f8;
+}
+
+tbody tr:hover {
+    background-color: #dbeafe;
+}
+
+/* 13. Footer */
+
+footer {
+    background-color: #173657;
+    color: white;
+
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* 14. Responsive Design - Mobile Screens */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .hero {
+        padding: 35px 15px;
+    }
+
+    .card-container {
+        flex-direction: column;
+    }
+
+    .skill-card,
+    .project-card {
+        flex: 1 1 auto;
+        width: 100%;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .form-container {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .form-container h1 {
+        font-size: 24px;
+    }
+
+    .section {
+        padding: 18px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    fieldset {
+        padding: 15px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+        white-space: nowrap;
+    }
+}

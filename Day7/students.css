@@ -1,0 +1,284 @@
+
+/* Universal Selector */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #25374b;
+    line-height: 1.6;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    background-color: #173657;
+    color: white;
+    padding: 18px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 24px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background-color: #316da4;
+}
+
+/* Header Section */
+
+.hero {
+    background: linear-gradient(
+        135deg, #173657, #316da4
+    );
+
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 16px;
+}
+
+/* Main Container */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+    flex: 1;
+}
+
+/* Student Records Section */
+
+.records-section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px
+                rgba(0, 0, 0, 0.08);
+}
+
+.records-section h2 {
+    color: #173657;
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #64748b;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Table Container */
+
+.table-container {
+    overflow-x: auto;
+    border-radius: 8px;
+    border: 1px solid #dbe4ee;
+}
+
+/* Table Styling */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+/* Table Heading */
+
+thead {
+    background-color: #173657;
+    color: white;
+}
+
+th {
+    padding: 16px;
+    text-align: left;
+    font-size: 15px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Table Data */
+
+td {
+    padding: 16px;
+    font-size: 15px;
+    border-bottom: 1px solid #dbe4ee;
+}
+
+/* Alternate Row Colours */
+
+tbody tr:nth-child(even) {
+    background-color: #f0f4f8;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+/* Table Hover Effect */
+
+tbody tr:hover {
+    background-color: #dbeafe;
+    transition: background-color 0.3s;
+}
+
+/* Student ID Column */
+
+td:first-child {
+    font-weight: bold;
+    color: #173657;
+}
+
+/* Marks Column */
+
+td:last-child {
+    font-weight: bold;
+    color: #15803d;
+}
+
+/* Table Footer */
+
+.table-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.table-footer p {
+    color: #475569;
+}
+
+/* Register Button */
+
+.btn {
+    display: inline-block;
+    background-color: #173657;
+    color: white;
+    text-decoration: none;
+
+    padding: 12px 22px;
+    border-radius: 6px;
+
+    font-size: 15px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #316da4;
+}
+
+/* Footer */
+
+footer {
+    background-color: #173657;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .hero {
+        padding: 30px 15px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .container {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .records-section {
+        padding: 15px;
+    }
+
+    .records-section h2 {
+        font-size: 22px;
+    }
+
+    th, td {
+        padding: 12px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .table-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
