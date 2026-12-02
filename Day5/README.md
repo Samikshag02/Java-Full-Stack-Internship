@@ -113,3 +113,10 @@ This practical focuses on Git and GitHub operations
 for managing Java Full Stack Development assignments,
 tracking source code changes and maintaining an
 organised project repository.
+
+## Branching Practice
+
+- Created a new feature branch.
+- Switched from main to feature-update.
+- Modified project documentation.
+- Practised committing and merging changes.
