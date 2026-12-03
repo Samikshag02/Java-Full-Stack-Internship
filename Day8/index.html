@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Day 8 - JavaScript Fundamentals</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef3f8;
+            margin: 0;
+        }
+
+        header {
+            background-color: #173657;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1 1 250px;
+            box-shadow: 0 4px 10px #00000015;
+        }
+
+        h2 {
+            color: #173657;
+        }
+
+        button {
+            background-color: #316da4;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #173657;
+        }
+
+        #output {
+            background-color: #172331;
+            color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            min-height: 150px;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            background-color: #173657;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>JavaScript Fundamentals</h1>
+        <p>Day 8 - Java Full Stack Development</p>
+    </header>
+
+    <main class="container">
+
+        <div class="cards">
+
+            <div class="card">
+                <h2>Conditions and Loops</h2>
+                <p>Even or odd, largest number and table.</p>
+
+                <button onclick="runProgram('conditions-loops.js')">
+                    Run Program
+                </button>
+            </div>
+
+            <div class="card">
+                <h2>Functions</h2>
+                <p>Perform basic mathematical calculations.</p>
+
+                <button onclick="runProgram('functions.js')">
+                    Run Program
+                </button>
+            </div>
+
+            <div class="card">
+                <h2>Array Operations</h2>
+                <p>Add, remove, search and sort elements.</p>
+
+                <button onclick="runProgram('arrays.js')">
+                    Run Program
+                </button>
+            </div>
+
+            <div class="card">
+                <h2>Objects</h2>
+                <p>Create and access student properties.</p>
+
+                <button onclick="runProgram('objects.js')">
+                    Run Program
+                </button>
+            </div>
+
+            <div class="card">
+                <h2>Problem Solving</h2>
+                <p>Factorial, prime, palindrome and Fibonacci.</p>
+
+                <button onclick="runProgram('problem-solving.js')">
+                    Run Program
+                </button>
+            </div>
+
+        </div>
+
+        <h2>Program Output</h2>
+
+        <pre id="output">Select a program to view its output.</pre>
+
+        <button onclick="clearOutput()">
+            Clear Output
+        </button>
+
+    </main>
+
+    <footer>
+        <p>Developed by Samiksha Vinod Gaikwad</p>
+        <p>TechnoSignia Internship 2026</p>
+    </footer>
+
+    <script>
+
+        let activeWorker = null;
+
+        function runProgram(filename) {
+
+            if (activeWorker) {
+                activeWorker.terminate();
+            }
+
+            const output = document.getElementById("output");
+
+            output.textContent = "Running: " + filename + "\n\n";
+
+            const workerCode = `
+                console.log = (...args) => {
+                    self.postMessage(args.join(" "));
+                };
+
+                try {
+                    importScripts(${JSON.stringify(
+                        new URL(filename, window.location.href).href
+                    )});
+                } catch (error) {
+                    self.postMessage("Error: " + error.message);
+                }
+            `;
+
+            const blob = new Blob(
+                [workerCode],
+                { type: "application/javascript" }
+            );
+
+            const workerURL = URL.createObjectURL(blob);
+
+            const worker = new Worker(workerURL);
+
+            activeWorker = worker;
+
+            URL.revokeObjectURL(workerURL);
+
+            worker.onmessage = function(event) {
+                if (activeWorker === worker) {
+                    output.textContent += event.data + "\n";
+                }
+            };
+
+            worker.onerror = function(event) {
+                if (activeWorker === worker) {
+                    output.textContent += "Error: " + event.message;
+                }
+            };
+        }
+
+        function clearOutput() {
+
+            if (activeWorker) {
+                activeWorker.terminate();
+                activeWorker = null;
+            }
+
+            document.getElementById("output").textContent =
+                "Select a program to view its output.";
+        }
+
+    </script>
+
+</body>
+</html>
