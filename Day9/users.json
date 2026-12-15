@@ -1,0 +1,93 @@
+
+[
+    {
+        "id": 1,
+        "name": "Aditi Patil",
+        "email": "aditi.patil@example.com",
+        "phone": "+91 98XXX XX101",
+        "address": {
+            "city": "Pune"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Rahul Sharma",
+        "email": "rahul.sharma@example.com",
+        "phone": "+91 98XXX XX102",
+        "address": {
+            "city": "Mumbai"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Sneha Jadhav",
+        "email": "sneha.jadhav@example.com",
+        "phone": "+91 98XXX XX103",
+        "address": {
+            "city": "Nashik"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Rohan Deshmukh",
+        "email": "rohan.deshmukh@example.com",
+        "phone": "+91 98XXX XX104",
+        "address": {
+            "city": "Nagpur"
+        }
+    },
+    {
+        "id": 5,
+        "name": "Priya Shinde",
+        "email": "priya.shinde@example.com",
+        "phone": "+91 98XXX XX105",
+        "address": {
+            "city": "Kolhapur"
+        }
+    },
+    {
+        "id": 6,
+        "name": "Arjun Mehta",
+        "email": "arjun.mehta@example.com",
+        "phone": "+91 98XXX XX106",
+        "address": {
+            "city": "Ahmedabad"
+        }
+    },
+    {
+        "id": 7,
+        "name": "Neha Verma",
+        "email": "neha.verma@example.com",
+        "phone": "+91 98XXX XX107",
+        "address": {
+            "city": "Delhi"
+        }
+    },
+    {
+        "id": 8,
+        "name": "Karan Singh",
+        "email": "karan.singh@example.com",
+        "phone": "+91 98XXX XX108",
+        "address": {
+            "city": "Jaipur"
+        }
+    },
+    {
+        "id": 9,
+        "name": "Ananya Rao",
+        "email": "ananya.rao@example.com",
+        "phone": "+91 98XXX XX109",
+        "address": {
+            "city": "Bengaluru"
+        }
+    },
+    {
+        "id": 10,
+        "name": "Siddharth Kulkarni",
+        "email": "siddharth.kulkarni@example.com",
+        "phone": "+91 98XXX XX110",
+        "address": {
+            "city": "Hyderabad"
+        }
+    }
+]
