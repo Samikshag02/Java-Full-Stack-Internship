@@ -1,0 +1,181 @@
+/* Package Banner */
+
+.packages-banner {
+  background: linear-gradient(135deg, #0f766e, #134e4a);
+  color: white;
+  text-align: center;
+  padding: 65px 25px;
+}
+
+.packages-banner h1 {
+  font-size: 45px;
+  margin-bottom: 12px;
+}
+
+.packages-banner p {
+  font-size: 18px;
+  color: #ccfbf1;
+}
+
+/* Package Section */
+
+.packages-section {
+  max-width: 1250px;
+  margin: auto;
+  padding: 60px 25px;
+}
+
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* Package Cards */
+
+.package-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.package-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.package-image {
+  position: relative;
+  height: 230px;
+  overflow: hidden;
+}
+
+.package-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.duration-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #0f766e;
+  color: white;
+  padding: 7px 12px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+/* Package Information */
+
+.package-content {
+  padding: 24px;
+}
+
+.package-location {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.package-content h3 {
+  font-size: 23px;
+  color: #0f172a;
+  margin: 10px 0;
+}
+
+.package-description {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+/* Package Price */
+
+.package-price {
+  color: #0f766e;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.package-price span {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: normal;
+}
+
+/* Expandable Details */
+
+.package-details summary {
+  background: #0f766e;
+  color: white;
+  padding: 12px 15px;
+  border-radius: 7px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.package-details summary:hover {
+  background: #115e59;
+}
+
+.package-details h4 {
+  margin-top: 18px;
+  color: #0f172a;
+}
+
+.package-details ul {
+  padding-left: 22px;
+  margin: 12px 0;
+  color: #475569;
+}
+
+.package-details li {
+  padding: 4px 0;
+}
+
+.package-details p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+  .packages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .packages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .packages-banner h1 {
+    font-size: 32px;
+  }
+
+  .packages-section {
+    padding: 40px 20px;
+  }
+}
+.package-inquiry-btn {
+  display: block;
+  text-align: center;
+  background: #fbbf24;
+  color: #0f172a;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 12px;
+  transition: 0.3s;
+}
+
+.package-inquiry-btn:hover {
+  background: #f59e0b;
+}

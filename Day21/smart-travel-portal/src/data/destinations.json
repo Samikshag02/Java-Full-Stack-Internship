@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Goa",
+    "state": "Goa",
+    "category": "Beach",
+    "image": "goa",
+    "description": "Explore beautiful beaches, vibrant nightlife, Portuguese architecture and delicious coastal cuisine.",
+    "attractions": ["Baga Beach", "Calangute Beach", "Fort Aguada", "Dudhsagar Falls"],
+    "activities": ["Water Sports", "Beach Sightseeing", "Boat Cruise"],
+    "bestTime": "November to February"
+  },
+  {
+    "id": 2,
+    "name": "Manali",
+    "state": "Himachal Pradesh",
+    "category": "Mountains",
+    "image": "manali",
+    "description": "Discover scenic Himalayan mountains, beautiful valleys and exciting adventure activities.",
+    "attractions": ["Solang Valley", "Hadimba Temple", "Old Manali", "Rohtang Pass"],
+    "activities": ["Trekking", "Paragliding", "Sightseeing"],
+    "bestTime": "March to June"
+  },
+  {
+    "id": 3,
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "category": "Heritage",
+    "image": "jaipur",
+    "description": "Experience the royal heritage of Rajasthan through magnificent forts, palaces and colourful markets.",
+    "attractions": ["Hawa Mahal", "Amber Fort", "City Palace", "Jal Mahal"],
+    "activities": ["Heritage Tours", "Shopping", "Photography"],
+    "bestTime": "October to March"
+  },
+  {
+    "id": 4,
+    "name": "Munnar",
+    "state": "Kerala",
+    "category": "Nature",
+    "image": "kerala",
+    "description": "Enjoy peaceful hill stations, green tea plantations, waterfalls and beautiful natural scenery.",
+    "attractions": ["Tea Museum", "Mattupetty Dam", "Echo Point", "Eravikulam National Park"],
+    "activities": ["Nature Walks", "Tea Plantation Tours", "Photography"],
+    "bestTime": "September to March"
+  },
+  {
+    "id": 5,
+    "name": "Kashmir",
+    "state": "Jammu and Kashmir",
+    "category": "Mountains",
+    "image": "kashmir",
+    "description": "Explore breathtaking mountain landscapes, peaceful lakes, gardens and spectacular valleys.",
+    "attractions": ["Dal Lake", "Gulmarg", "Pahalgam", "Sonamarg"],
+    "activities": ["Shikara Ride", "Sightseeing", "Mountain Activities"],
+    "bestTime": "March to October"
+  },
+  {
+    "id": 6,
+    "name": "Agra",
+    "state": "Uttar Pradesh",
+    "category": "Heritage",
+    "image": "agra",
+    "description": "Discover Mughal architecture, historic monuments and the world-famous Taj Mahal.",
+    "attractions": ["Taj Mahal", "Agra Fort", "Mehtab Bagh", "Fatehpur Sikri"],
+    "activities": ["Heritage Tours", "Photography", "Shopping"],
+    "bestTime": "October to March"
+  }
+]

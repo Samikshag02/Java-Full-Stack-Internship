@@ -1,0 +1,85 @@
+.favorites-banner {
+  background: linear-gradient(135deg, #0f766e, #134e4a);
+  color: white;
+  text-align: center;
+  padding: 65px 25px;
+}
+
+.favorites-banner h1 {
+  font-size: 45px;
+  margin-bottom: 12px;
+}
+
+.favorites-banner p {
+  color: #ccfbf1;
+  font-size: 18px;
+}
+
+.empty-favorites {
+  text-align: center;
+  background: white;
+  border-radius: 15px;
+  padding: 65px 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.empty-heart {
+  font-size: 80px;
+  color: #0f766e;
+}
+
+.empty-favorites h2 {
+  margin-bottom: 12px;
+}
+
+.empty-favorites p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.favorite-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.remove-favorite {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.remove-favorite:hover {
+  background: #fecaca;
+}
+
+.save-favorite-btn {
+  background: white;
+  border: 1px solid #0f766e;
+  color: #0f766e;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+.save-favorite-btn.saved {
+  background: #fff1f2;
+  color: #e11d48;
+  border-color: #e11d48;
+}
+
+.save-favorite-btn:hover {
+  background: #f0fdfa;
+}
+
+@media (max-width: 600px) {
+  .favorites-banner h1 {
+    font-size: 32px;
+  }
+}

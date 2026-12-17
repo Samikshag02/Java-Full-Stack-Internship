@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Goa Beach Escape",
+    "destination": "Goa",
+    "duration": "4 Days / 3 Nights",
+    "price": 12999,
+    "image": "goa",
+    "description": "Enjoy beautiful beaches, water sports and coastal sightseeing.",
+    "includes": ["Hotel Stay", "Breakfast", "Sightseeing"]
+  },
+  {
+    "id": 2,
+    "name": "Manali Mountain Adventure",
+    "destination": "Himachal Pradesh",
+    "duration": "6 Days / 5 Nights",
+    "price": 18999,
+    "image": "manali",
+    "description": "Experience scenic mountains, beautiful valleys and adventure activities.",
+    "includes": ["Hotel Stay", "Breakfast", "Local Transport"]
+  },
+  {
+    "id": 3,
+    "name": "Royal Rajasthan Tour",
+    "destination": "Jaipur",
+    "duration": "5 Days / 4 Nights",
+    "price": 15999,
+    "image": "jaipur",
+    "description": "Discover magnificent forts, royal palaces and colourful markets.",
+    "includes": ["Hotel Stay", "Breakfast", "Heritage Sightseeing"]
+  },
+  {
+    "id": 4,
+    "name": "Beautiful Kerala Retreat",
+    "destination": "Munnar",
+    "duration": "5 Days / 4 Nights",
+    "price": 17999,
+    "image": "kerala",
+    "description": "Relax among lush tea plantations, waterfalls and peaceful hills.",
+    "includes": ["Hotel Stay", "Breakfast", "Nature Tours"]
+  },
+  {
+    "id": 5,
+    "name": "Kashmir Paradise Tour",
+    "destination": "Kashmir",
+    "duration": "7 Days / 6 Nights",
+    "price": 24999,
+    "image": "kashmir",
+    "description": "Explore scenic valleys, peaceful lakes and breathtaking mountains.",
+    "includes": ["Hotel Stay", "Breakfast", "Shikara Ride"]
+  },
+  {
+    "id": 6,
+    "name": "Agra Heritage Experience",
+    "destination": "Agra",
+    "duration": "3 Days / 2 Nights",
+    "price": 8999,
+    "image": "agra",
+    "description": "Explore the Taj Mahal and historical Mughal architecture.",
+    "includes": ["Hotel Stay", "Breakfast", "Heritage Tour"]
+  }
+]
