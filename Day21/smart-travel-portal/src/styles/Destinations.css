@@ -1,3 +1,5 @@
+/* Destination Page Banner */
+
 .destination-banner {
   background: linear-gradient(135deg, #0f766e, #134e4a);
   color: white;
@@ -15,6 +17,8 @@
   color: #ccfbf1;
 }
 
+/* Category Badge */
+
 .category-badge {
   display: inline-block;
   background: #ccfbf1;
@@ -31,6 +35,8 @@
   font-size: 15px;
 }
 
+/* Individual Destination Details */
+
 .destination-details {
   max-width: 1250px;
   margin: auto;
@@ -42,11 +48,14 @@
   color: #0f766e;
   font-weight: 600;
   margin-bottom: 25px;
+  transition: 0.3s;
 }
 
 .back-link:hover {
   color: #f59e0b;
 }
+
+/* Details Card Layout */
 
 .details-container {
   display: grid;
@@ -57,12 +66,24 @@
   box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
 }
 
+.details-image {
+  width: 100%;
+  min-width: 0;
+  align-self: start;
+  padding: 15px;
+}
+
 .details-image img {
   width: 100%;
-  height: 100%;
-  min-height: 450px;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+  display: block;
 }
+/* Destination Information */
 
 .details-content {
   padding: 35px;
@@ -88,22 +109,55 @@
 }
 
 .details-content ul {
-  padding-left: 20px;
+  padding-left: 22px;
   color: #475569;
+  list-style-type: disc;
 }
 
 .details-content li {
   padding: 5px 0;
 }
 
+/* Estimated Destination Price */
+
+.destination-estimate {
+  font-size: 26px;
+  color: #0f766e;
+  font-weight: 700;
+  margin: 16px 0;
+}
+
+.destination-estimate span {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: normal;
+}
+
+/* Destination Card Buttons */
+
+.destination-card-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.destination-card-actions .save-favorite-btn {
+  margin-top: 0;
+}
+
+/* Responsive Tablet Design */
+
 @media (max-width: 768px) {
+
   .details-container {
     grid-template-columns: 1fr;
   }
 
   .details-image img {
     min-height: 0;
-    height: 300px;
+    height: 350px;
   }
 
   .details-content {
@@ -112,5 +166,41 @@
 
   .destination-banner h1 {
     font-size: 32px;
+  }
+
+  .details-content h2 {
+    font-size: 30px;
+  }
+}
+
+/* Responsive Mobile Design */
+
+@media (max-width: 600px) {
+
+  .destination-banner {
+    padding: 45px 20px;
+  }
+
+  .destination-details {
+    padding: 30px 15px;
+  }
+
+  .details-image img {
+    height: 250px;
+  }
+
+  .details-content {
+    padding: 22px;
+  }
+
+  .destination-card-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .destination-card-actions a,
+  .destination-card-actions button {
+    text-align: center;
+    width: 100%;
   }
 }

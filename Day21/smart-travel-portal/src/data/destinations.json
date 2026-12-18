@@ -5,7 +5,8 @@
     "state": "Goa",
     "category": "Beach",
     "image": "goa",
-    "description": "Explore beautiful beaches, vibrant nightlife, Portuguese architecture and delicious coastal cuisine.",
+    "price": 12999,
+    "description": "Explore beautiful beaches, vibrant nightlife and coastal cuisine.",
     "attractions": ["Baga Beach", "Calangute Beach", "Fort Aguada", "Dudhsagar Falls"],
     "activities": ["Water Sports", "Beach Sightseeing", "Boat Cruise"],
     "bestTime": "November to February"
@@ -16,7 +17,8 @@
     "state": "Himachal Pradesh",
     "category": "Mountains",
     "image": "manali",
-    "description": "Discover scenic Himalayan mountains, beautiful valleys and exciting adventure activities.",
+    "price": 18999,
+    "description": "Discover scenic Himalayan mountains, beautiful valleys and adventure activities.",
     "attractions": ["Solang Valley", "Hadimba Temple", "Old Manali", "Rohtang Pass"],
     "activities": ["Trekking", "Paragliding", "Sightseeing"],
     "bestTime": "March to June"
@@ -27,7 +29,8 @@
     "state": "Rajasthan",
     "category": "Heritage",
     "image": "jaipur",
-    "description": "Experience the royal heritage of Rajasthan through magnificent forts, palaces and colourful markets.",
+    "price": 15999,
+    "description": "Experience the royal heritage of Rajasthan through magnificent forts and palaces.",
     "attractions": ["Hawa Mahal", "Amber Fort", "City Palace", "Jal Mahal"],
     "activities": ["Heritage Tours", "Shopping", "Photography"],
     "bestTime": "October to March"
@@ -38,7 +41,8 @@
     "state": "Kerala",
     "category": "Nature",
     "image": "kerala",
-    "description": "Enjoy peaceful hill stations, green tea plantations, waterfalls and beautiful natural scenery.",
+    "price": 17999,
+    "description": "Enjoy peaceful hills, green tea plantations and beautiful waterfalls.",
     "attractions": ["Tea Museum", "Mattupetty Dam", "Echo Point", "Eravikulam National Park"],
     "activities": ["Nature Walks", "Tea Plantation Tours", "Photography"],
     "bestTime": "September to March"
@@ -49,7 +53,8 @@
     "state": "Jammu and Kashmir",
     "category": "Mountains",
     "image": "kashmir",
-    "description": "Explore breathtaking mountain landscapes, peaceful lakes, gardens and spectacular valleys.",
+    "price": 24999,
+    "description": "Explore breathtaking mountain landscapes, peaceful lakes and spectacular valleys.",
     "attractions": ["Dal Lake", "Gulmarg", "Pahalgam", "Sonamarg"],
     "activities": ["Shikara Ride", "Sightseeing", "Mountain Activities"],
     "bestTime": "March to October"
@@ -60,7 +65,8 @@
     "state": "Uttar Pradesh",
     "category": "Heritage",
     "image": "agra",
-    "description": "Discover Mughal architecture, historic monuments and the world-famous Taj Mahal.",
+    "price": 8999,
+    "description": "Discover historic Mughal monuments and the magnificent Taj Mahal.",
     "attractions": ["Taj Mahal", "Agra Fort", "Mehtab Bagh", "Fatehpur Sikri"],
     "activities": ["Heritage Tours", "Photography", "Shopping"],
     "bestTime": "October to March"
