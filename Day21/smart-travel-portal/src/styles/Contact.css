@@ -1,3 +1,5 @@
+/* Contact Banner */
+
 .contact-banner {
   background: linear-gradient(135deg, #0f766e, #134e4a);
   color: white;
@@ -15,6 +17,8 @@
   font-size: 18px;
 }
 
+/* Main Contact Layout */
+
 .contact-section {
   max-width: 1250px;
   margin: auto;
@@ -22,7 +26,10 @@
   display: grid;
   grid-template-columns: 1fr 1.6fr;
   gap: 35px;
+  align-items: start;
 }
+
+/* Contact Information */
 
 .contact-info h2,
 .contact-form-card h2 {
@@ -43,18 +50,28 @@
   padding: 22px;
   margin-top: 20px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.contact-info-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
 }
 
 .contact-info-card h3 {
   font-size: 19px;
+  color: #0f172a;
   margin-bottom: 10px;
 }
+
+/* Contact Form Card */
 
 .contact-form-card {
   background: white;
   border-radius: 15px;
   padding: 35px;
   box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e2e8f0;
 }
 
 .contact-form-grid {
@@ -62,6 +79,8 @@
   grid-template-columns: repeat(2, 1fr);
   gap: 22px;
 }
+
+/* Form Fields */
 
 .contact-form-group {
   display: flex;
@@ -84,22 +103,28 @@
   border-radius: 8px;
   font-size: 14px;
   background: #f8fafc;
+  color: #334155;
   outline: none;
+  transition: 0.2s;
 }
 
 .contact-form-group input:focus,
 .contact-form-group textarea:focus {
   border-color: #0f766e;
+  background: white;
   box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.1);
 }
 
 .contact-form-group textarea {
   resize: vertical;
+  min-height: 120px;
 }
 
 .full-width {
   grid-column: 1 / -1;
 }
+
+/* Submit Button */
 
 .inquiry-btn {
   width: 100%;
@@ -111,34 +136,84 @@
   font-size: 16px;
   font-weight: 600;
   margin-top: 25px;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
 .inquiry-btn:hover {
   background: #115e59;
+  box-shadow: 0 4px 12px rgba(15, 118, 110, 0.2);
 }
+
+/* Day 24 - Form Validation Errors */
+
+.field-error {
+  color: #dc2626;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* Invalid Input Styling */
+
+.contact-form-group input.invalid-input,
+.contact-form-group textarea.invalid-input {
+  border: 1px solid #dc2626;
+  background-color: #fff5f5;
+}
+
+.contact-form-group input.invalid-input:focus,
+.contact-form-group textarea.invalid-input:focus {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}
+
+/* Successful Submission Message */
 
 .inquiry-success {
   background: #dcfce7;
   color: #166534;
-  border: 1px solid #bbf7d0;
-  padding: 15px;
+  border: 1px solid #86efac;
+  padding: 18px;
   border-radius: 8px;
-  margin-bottom: 20px;
+  margin-bottom: 25px;
 }
 
+.inquiry-success strong {
+  display: block;
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.inquiry-success p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Tablet Responsive Design */
+
 @media (max-width: 900px) {
+
   .contact-section {
     grid-template-columns: 1fr;
   }
+
 }
 
+/* Mobile Responsive Design */
+
 @media (max-width: 600px) {
+
   .contact-form-grid {
     grid-template-columns: 1fr;
   }
 
   .contact-banner h1 {
     font-size: 32px;
+  }
+
+  .contact-banner {
+    padding: 45px 20px;
   }
 
   .contact-form-card {
@@ -148,4 +223,10 @@
   .contact-section {
     padding: 40px 20px;
   }
+
+  .contact-info h2,
+  .contact-form-card h2 {
+    font-size: 24px;
+  }
+
 }
