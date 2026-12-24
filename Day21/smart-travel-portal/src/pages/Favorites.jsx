@@ -112,7 +112,7 @@ function Favorites() {
                   <div className="favorite-actions">
 
                     <Link
-                      to={`/destinations?id=${destination.id}`}
+                     to={`/destinations?id=${destination.id}`}
                       className="primary-btn"
                     >
                       View Details

@@ -139,7 +139,7 @@ function Home() {
                 <p>{destination.description}</p>
 
                <Link
-  to={`/destinations?id=${destination.id}`}
+  to={`/destinations/${destination.id}`}
   className="explore-link"
 >
   Explore Destination →

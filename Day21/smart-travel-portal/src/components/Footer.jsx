@@ -20,14 +20,22 @@ function Footer() {
         </div>
 
         <div className="footer-section">
-          <h3>Quick Links</h3>
 
-          <Link to="/">Home</Link>
-          <Link to="/destinations">Destinations</Link>
-          <Link to="/packages">Tour Packages</Link>
-          <Link to="/favorites">Favorites</Link>
-          <Link to="/contact">Contact Us</Link>
-        </div>
+  <h3>Quick Links</h3>
+
+  <Link to="/">Home</Link>
+
+  <Link to="/destinations">Destinations</Link>
+
+  <Link to="/packages">Tour Packages</Link>
+
+  <Link to="/favorites">Favorites</Link>
+
+  <Link to="/about">About Us</Link>
+
+  <Link to="/contact">Contact Us</Link>
+
+</div>
 
         <div className="footer-section">
           <h3>Popular Destinations</h3>

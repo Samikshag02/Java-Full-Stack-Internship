@@ -1,0 +1,177 @@
+/* About Page Banner */
+
+.about-banner {
+  background: linear-gradient(135deg, #0f766e, #134e4a);
+  color: white;
+  padding: 65px 25px;
+  text-align: center;
+}
+
+.about-banner h1 {
+  font-size: 45px;
+  margin-bottom: 12px;
+}
+
+.about-banner p {
+  color: #ccfbf1;
+  font-size: 18px;
+}
+
+/* About Page Content */
+
+.about-section {
+  max-width: 1250px;
+  margin: auto;
+  padding: 60px 25px;
+}
+
+.about-introduction {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.about-introduction h2,
+.about-project h2 {
+  color: #0f766e;
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.about-introduction p {
+  color: #64748b;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+/* About Feature Cards */
+
+.about-features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin: 40px 0;
+}
+
+.about-card {
+  background: white;
+  padding: 30px 20px;
+  text-align: center;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.about-card span {
+  display: block;
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.about-card h3 {
+  color: #0f766e;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.about-card p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Project Information */
+
+.about-project {
+  text-align: center;
+  background: #f0fdfa;
+  border-radius: 15px;
+  padding: 40px 25px;
+}
+
+.about-project p {
+  color: #475569;
+  margin-bottom: 15px;
+}
+
+.about-project .primary-btn {
+  margin-top: 15px;
+}
+
+/* 404 Not Found Page */
+
+.not-found-page {
+  min-height: 550px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: #f0fdfa;
+  padding: 60px 25px;
+}
+
+.not-found-content {
+  max-width: 700px;
+}
+
+.not-found-content h1 {
+  font-size: clamp(100px, 15vw, 160px);
+  color: #0f766e;
+  line-height: 1.2;
+}
+
+.not-found-content h2 {
+  font-size: 32px;
+  color: #0f172a;
+  margin: 20px 0;
+}
+
+.not-found-content p {
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.not-found-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.not-found-secondary {
+  border: 2px solid #0f766e;
+  color: #0f766e;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.not-found-secondary:hover {
+  background: #ccfbf1;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+  .about-features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+
+  .about-banner h1,
+  .not-found-content h2 {
+    font-size: 30px;
+  }
+
+  .about-section {
+    padding: 40px 20px;
+  }
+
+  .not-found-buttons {
+    flex-direction: column;
+  }
+}
