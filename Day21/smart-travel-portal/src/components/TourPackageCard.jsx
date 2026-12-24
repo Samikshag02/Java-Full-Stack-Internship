@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+
 import destinationImages from "../data/destinationImages";
 
 import "../styles/Packages.css";
@@ -9,8 +10,6 @@ function TourPackageCard({ tour }) {
 
     <article className="package-card">
 
-      {/* Package Image */}
-
       <div className="package-image">
 
         <img
@@ -20,40 +19,59 @@ function TourPackageCard({ tour }) {
         />
 
         <span className="duration-badge">
-
           {tour.duration}
-
         </span>
 
       </div>
 
-      {/* Package Information */}
-
       <div className="package-content">
 
         <p className="package-location">
-
           📍 {tour.destination}
-
         </p>
 
         <h3>{tour.name}</h3>
 
         <p className="package-description">
-
           {tour.description}
-
         </p>
 
         <div className="package-price">
 
           ₹{tour.price.toLocaleString("en-IN")}
 
-          <span> / person</span>
+          <span> / person (estimated)</span>
 
         </div>
 
-        {/* Package Details */}
+        {/* Package Highlights */}
+
+        {tour.highlights?.length > 0 && (
+
+          <div className="package-highlights">
+
+            <h4>Package Highlights</h4>
+
+            <div className="highlight-tags">
+
+              {tour.highlights.map((highlight) => (
+
+                <span
+                  className="highlight-tag"
+                  key={highlight}
+                >
+                  {highlight}
+                </span>
+
+              ))}
+
+            </div>
+
+          </div>
+
+        )}
+
+        {/* Expandable Package Details */}
 
         <details className="package-details">
 
@@ -71,18 +89,42 @@ function TourPackageCard({ tour }) {
 
           </ul>
 
-          <p>Duration: {tour.duration}</p>
+          <p>
+            <strong>Duration:</strong> {tour.duration}
+          </p>
+
+          {tour.itinerary?.length > 0 && (
+
+            <div className="package-itinerary">
+
+              <h4>Sample Day-wise Itinerary</h4>
+
+              {tour.itinerary.map((activity, index) => (
+
+                <div
+                  className="itinerary-day"
+                  key={`${tour.id}-${index}`}
+                >
+
+                  <span className="day-number">
+                    Day {index + 1}
+                  </span>
+
+                  <p>{activity}</p>
+
+                </div>
+
+              ))}
+
+            </div>
+
+          )}
 
         </details>
 
-        {/* Inquiry Button */}
-
         <Link
-
           to={`/contact?package=${encodeURIComponent(tour.name)}`}
-
           className="package-inquiry-btn"
-
         >
 
           Inquire Now →
