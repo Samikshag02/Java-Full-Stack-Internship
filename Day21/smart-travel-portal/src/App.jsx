@@ -1,21 +1,35 @@
-import { useEffect } from "react";
+import { useEffect, lazy, Suspense } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+import LoadingState from "./components/LoadingState";
 
 import Home from "./pages/Home";
-import Destinations from "./pages/Destinations";
 import DestinationDetails from "./pages/DestinationDetails";
-import Packages from "./pages/Packages";
-import Favorites from "./pages/Favorites";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 
+// Lazy loading of page components
+
+const Destinations = lazy(() =>
+  import("./pages/Destinations")
+);
+
+const Packages = lazy(() =>
+  import("./pages/Packages")
+);
+
+const Favorites = lazy(() =>
+  import("./pages/Favorites")
+);
+
 function App() {
 
   const { pathname, search } = useLocation();
+
+  // Scroll to top when navigation changes
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -28,46 +42,53 @@ function App() {
 
       <main>
 
-        <Routes>
+        <Suspense fallback={<LoadingState />}>
 
-          <Route path="/" element={<Home />} />
+          <Routes>
 
-          <Route
-            path="/destinations"
-            element={<Destinations />}
-          />
+            <Route
+              path="/"
+              element={<Home />}
+            />
 
-          <Route
-            path="/destinations/:id"
-            element={<DestinationDetails />}
-          />
+            <Route
+              path="/destinations"
+              element={<Destinations />}
+            />
 
-          <Route
-            path="/packages"
-            element={<Packages />}
-          />
+            <Route
+              path="/destinations/:id"
+              element={<DestinationDetails />}
+            />
 
-          <Route
-            path="/favorites"
-            element={<Favorites />}
-          />
+            <Route
+              path="/packages"
+              element={<Packages />}
+            />
 
-          <Route
-            path="/about"
-            element={<About />}
-          />
+            <Route
+              path="/favorites"
+              element={<Favorites />}
+            />
 
-          <Route
-            path="/contact"
-            element={<Contact />}
-          />
+            <Route
+              path="/about"
+              element={<About />}
+            />
 
-          <Route
-            path="*"
-            element={<NotFound />}
-          />
+            <Route
+              path="/contact"
+              element={<Contact />}
+            />
 
-        </Routes>
+            <Route
+              path="*"
+              element={<NotFound />}
+            />
+
+          </Routes>
+
+        </Suspense>
 
       </main>
 

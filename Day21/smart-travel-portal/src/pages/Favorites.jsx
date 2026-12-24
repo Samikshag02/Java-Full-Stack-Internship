@@ -1,27 +1,14 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 
+import EmptyState from "../components/EmptyState";
 import useFavorites from "../hooks/useFavorites";
-import destinations from "../data/destinations.json";
 
-import goa from "../assets/goa.jpeg";
-import manali from "../assets/manali.jpeg";
-import jaipur from "../assets/jaipur.jpeg";
-import kerala from "../assets/kerala.jpeg";
-import kashmir from "../assets/kashmir.jpeg";
-import agra from "../assets/agra.jpeg";
+import destinations from "../data/destinations.json";
+import destinationImages from "../data/destinationImages";
 
 import "../styles/Home.css";
 import "../styles/Favorites.css";
-
-const images = {
-  goa,
-  manali,
-  jaipur,
-  kerala,
-  kashmir,
-  agra
-};
 
 function Favorites() {
 
@@ -62,22 +49,13 @@ function Favorites() {
 
         {savedDestinations.length === 0 ? (
 
-          <div className="empty-favorites">
-
-            <div className="empty-heart">♡</div>
-
-            <h2>No Favorites Yet</h2>
-
-            <p>
-              Explore destinations and save the places
-              you would love to visit.
-            </p>
-
-            <Link to="/destinations" className="primary-btn">
-              Explore Destinations
-            </Link>
-
-          </div>
+          <EmptyState
+            icon="♡"
+            title="No Favorites Yet"
+            message="Explore destinations and save the places you would love to visit."
+            buttonText="Explore Destinations"
+            buttonLink="/destinations"
+          />
 
         ) : (
 
@@ -93,7 +71,7 @@ function Favorites() {
                 <div className="destination-image">
 
                   <img
-                    src={images[destination.image]}
+                    src={destinationImages[destination.image]}
                     alt={destination.name}
                   />
 
@@ -112,15 +90,18 @@ function Favorites() {
                   <div className="favorite-actions">
 
                     <Link
-                     to={`/destinations?id=${destination.id}`}
+                      to={`/destinations/${destination.id}`}
                       className="primary-btn"
                     >
                       View Details
                     </Link>
 
                     <button
+                      type="button"
                       className="remove-favorite"
-                      onClick={() => toggleFavorite(destination.id)}
+                      onClick={() =>
+                        toggleFavorite(destination.id)
+                      }
                     >
                       Remove
                     </button>

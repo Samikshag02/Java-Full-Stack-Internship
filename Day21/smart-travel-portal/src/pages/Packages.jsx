@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 
 import TourPackageCard from "../components/TourPackageCard";
+import EmptyState from "../components/EmptyState";
 
 import packages from "../data/packages.json";
 
@@ -13,7 +14,6 @@ function Packages() {
   }, []);
 
   return (
-
     <>
 
       <section className="packages-banner">
@@ -38,28 +38,37 @@ function Packages() {
 
         </div>
 
-        <div className="packages-grid">
+        {packages.length > 0 ? (
 
-          {packages.map((tour) => (
+          <div className="packages-grid">
 
-            <TourPackageCard
+            {packages.map((tour) => (
 
-              key={tour.id}
+              <TourPackageCard
+                key={tour.id}
+                tour={tour}
+              />
 
-              tour={tour}
+            ))}
 
-            />
+          </div>
 
-          ))}
+        ) : (
 
-        </div>
+          <EmptyState
+            icon="🧳"
+            title="No Tour Packages Available"
+            message="Explore our destinations while tour packages are unavailable."
+            buttonText="Explore Destinations"
+            buttonLink="/destinations"
+          />
+
+        )}
 
       </section>
 
     </>
-
   );
-
 }
 
 export default Packages;
