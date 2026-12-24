@@ -204,3 +204,69 @@
     width: 100%;
   }
 }
+/* Day 26 - Travel Information */
+
+.travel-info-section {
+    margin-top: 32px;
+    margin-bottom: 30px;
+}
+
+.travel-info-section h3 {
+    font-size: 22px;
+    color: #0f766e;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.travel-info-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px;
+    margin-bottom: 14px;
+    background: #f0fdfa;
+    border: 1px solid #ccfbf1;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.travel-info-card:hover {
+    background: #e0f7f4;
+    transform: translateY(-3px);
+}
+
+.travel-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    font-size: 24px;
+    background: white;
+    border-radius: 10px;
+}
+
+.travel-info-card h4 {
+    color: #0f766e;
+    font-size: 17px;
+    margin: 0 0 6px;
+}
+
+.travel-info-card p {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .travel-info-card {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .travel-info-section h3 {
+        font-size: 20px;
+    }
+}

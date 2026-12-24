@@ -50,11 +50,11 @@ function DestinationCard({
         <div className="destination-card-actions">
 
           <Link
-            to={`/destinations?id=${destination.id}`}
-            className="primary-btn"
-          >
-            View Details
-          </Link>
+    to={`/destinations/${destination.id}`}
+    className="destination-link"
+>
+    View Details →
+</Link>
 
           <button
             type="button"

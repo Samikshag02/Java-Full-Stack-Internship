@@ -111,6 +111,41 @@ function DestinationDetails() {
 
             </ul>
 
+            {destination.travelInfo && (
+  <section className="travel-info-section">
+
+    <h3>How to Reach {destination.name}</h3>
+
+    <div className="travel-info-card">
+      <span className="travel-icon">✈️</span>
+
+      <div>
+        <h4>By Air</h4>
+        <p>{destination.travelInfo.air}</p>
+      </div>
+    </div>
+
+    <div className="travel-info-card">
+      <span className="travel-icon">🚆</span>
+
+      <div>
+        <h4>By Train</h4>
+        <p>{destination.travelInfo.train}</p>
+      </div>
+    </div>
+
+    <div className="travel-info-card">
+      <span className="travel-icon">🚌</span>
+
+      <div>
+        <h4>By Road</h4>
+        <p>{destination.travelInfo.road}</p>
+      </div>
+    </div>
+
+  </section>
+)}
+
             <div className="destination-card-actions">
 
               <button

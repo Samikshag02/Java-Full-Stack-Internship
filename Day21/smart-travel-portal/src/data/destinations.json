@@ -1,74 +1,158 @@
 [
-  {
-    "id": 1,
-    "name": "Goa",
-    "state": "Goa",
-    "category": "Beach",
-    "image": "goa",
-    "price": 12999,
-    "description": "Explore beautiful beaches, vibrant nightlife and coastal cuisine.",
-    "attractions": ["Baga Beach", "Calangute Beach", "Fort Aguada", "Dudhsagar Falls"],
-    "activities": ["Water Sports", "Beach Sightseeing", "Boat Cruise"],
-    "bestTime": "November to February"
-  },
-  {
-    "id": 2,
-    "name": "Manali",
-    "state": "Himachal Pradesh",
-    "category": "Mountains",
-    "image": "manali",
-    "price": 18999,
-    "description": "Discover scenic Himalayan mountains, beautiful valleys and adventure activities.",
-    "attractions": ["Solang Valley", "Hadimba Temple", "Old Manali", "Rohtang Pass"],
-    "activities": ["Trekking", "Paragliding", "Sightseeing"],
-    "bestTime": "March to June"
-  },
-  {
-    "id": 3,
-    "name": "Jaipur",
-    "state": "Rajasthan",
-    "category": "Heritage",
-    "image": "jaipur",
-    "price": 15999,
-    "description": "Experience the royal heritage of Rajasthan through magnificent forts and palaces.",
-    "attractions": ["Hawa Mahal", "Amber Fort", "City Palace", "Jal Mahal"],
-    "activities": ["Heritage Tours", "Shopping", "Photography"],
-    "bestTime": "October to March"
-  },
-  {
-    "id": 4,
-    "name": "Munnar",
-    "state": "Kerala",
-    "category": "Nature",
-    "image": "kerala",
-    "price": 17999,
-    "description": "Enjoy peaceful hills, green tea plantations and beautiful waterfalls.",
-    "attractions": ["Tea Museum", "Mattupetty Dam", "Echo Point", "Eravikulam National Park"],
-    "activities": ["Nature Walks", "Tea Plantation Tours", "Photography"],
-    "bestTime": "September to March"
-  },
-  {
-    "id": 5,
-    "name": "Kashmir",
-    "state": "Jammu and Kashmir",
-    "category": "Mountains",
-    "image": "kashmir",
-    "price": 24999,
-    "description": "Explore breathtaking mountain landscapes, peaceful lakes and spectacular valleys.",
-    "attractions": ["Dal Lake", "Gulmarg", "Pahalgam", "Sonamarg"],
-    "activities": ["Shikara Ride", "Sightseeing", "Mountain Activities"],
-    "bestTime": "March to October"
-  },
-  {
-    "id": 6,
-    "name": "Agra",
-    "state": "Uttar Pradesh",
-    "category": "Heritage",
-    "image": "agra",
-    "price": 8999,
-    "description": "Discover historic Mughal monuments and the magnificent Taj Mahal.",
-    "attractions": ["Taj Mahal", "Agra Fort", "Mehtab Bagh", "Fatehpur Sikri"],
-    "activities": ["Heritage Tours", "Photography", "Shopping"],
-    "bestTime": "October to March"
-  }
+    {
+        "id":  1,
+        "name":  "Goa",
+        "state":  "Goa",
+        "category":  "Beach",
+        "image":  "goa",
+        "price":  12999,
+        "description":  "Explore beautiful beaches, vibrant nightlife and coastal cuisine.",
+        "attractions":  [
+                            "Baga Beach",
+                            "Calangute Beach",
+                            "Fort Aguada",
+                            "Dudhsagar Falls"
+                        ],
+        "activities":  [
+                           "Water Sports",
+                           "Beach Sightseeing",
+                           "Boat Cruise"
+                       ],
+        "bestTime":  "November to February",
+        "travelInfo":  {
+                           "train":  "Travel to Madgaon Railway Station.",
+                           "road":  "Buses and taxis are available from Mumbai, Pune and nearby cities.",
+                           "air":  "Fly to Dabolim Airport and take local transport."
+                       }
+    },
+    {
+        "id":  2,
+        "name":  "Manali",
+        "state":  "Himachal Pradesh",
+        "category":  "Mountains",
+        "image":  "manali",
+        "price":  18999,
+        "description":  "Discover scenic Himalayan mountains, beautiful valleys and adventure activities.",
+        "attractions":  [
+                            "Solang Valley",
+                            "Hadimba Temple",
+                            "Old Manali",
+                            "Rohtang Pass"
+                        ],
+        "activities":  [
+                           "Trekking",
+                           "Paragliding",
+                           "Sightseeing"
+                       ],
+        "bestTime":  "March to June",
+        "travelInfo":  {
+                           "train":  "Travel to Chandigarh Railway Station and continue by road.",
+                           "road":  "Travel by bus or taxi from Delhi or Chandigarh.",
+                           "air":  "Fly to Kullu-Manali Airport at Bhuntar."
+                       }
+    },
+    {
+        "id":  3,
+        "name":  "Jaipur",
+        "state":  "Rajasthan",
+        "category":  "Heritage",
+        "image":  "jaipur",
+        "price":  15999,
+        "description":  "Experience the royal heritage of Rajasthan through magnificent forts and palaces.",
+        "attractions":  [
+                            "Hawa Mahal",
+                            "Amber Fort",
+                            "City Palace",
+                            "Jal Mahal"
+                        ],
+        "activities":  [
+                           "Heritage Tours",
+                           "Shopping",
+                           "Photography"
+                       ],
+        "bestTime":  "October to March",
+        "travelInfo":  {
+                           "train":  "Travel to Jaipur Junction Railway Station.",
+                           "road":  "Travel by bus or car from Delhi and other nearby cities.",
+                           "air":  "Fly to Jaipur International Airport."
+                       }
+    },
+    {
+        "id":  4,
+        "name":  "Munnar",
+        "state":  "Kerala",
+        "category":  "Nature",
+        "image":  "kerala",
+        "price":  17999,
+        "description":  "Enjoy peaceful hills, green tea plantations and beautiful waterfalls.",
+        "attractions":  [
+                            "Tea Museum",
+                            "Mattupetty Dam",
+                            "Echo Point",
+                            "Eravikulam National Park"
+                        ],
+        "activities":  [
+                           "Nature Walks",
+                           "Tea Plantation Tours",
+                           "Photography"
+                       ],
+        "bestTime":  "September to March",
+        "travelInfo":  {
+                           "train":  "Travel to Aluva Railway Station and take a bus or taxi.",
+                           "road":  "Travel by bus or taxi from Kochi.",
+                           "air":  "Fly to Cochin International Airport and continue by road."
+                       }
+    },
+    {
+        "id":  5,
+        "name":  "Kashmir",
+        "state":  "Jammu and Kashmir",
+        "category":  "Mountains",
+        "image":  "kashmir",
+        "price":  24999,
+        "description":  "Explore breathtaking mountain landscapes, peaceful lakes and spectacular valleys.",
+        "attractions":  [
+                            "Dal Lake",
+                            "Gulmarg",
+                            "Pahalgam",
+                            "Sonamarg"
+                        ],
+        "activities":  [
+                           "Shikara Ride",
+                           "Sightseeing",
+                           "Mountain Activities"
+                       ],
+        "bestTime":  "March to October",
+        "travelInfo":  {
+                           "train":  "Travel to Srinagar Railway Station, subject to available connections.",
+                           "road":  "Travel from Jammu to Srinagar via NH44, subject to road conditions.",
+                           "air":  "Fly to Srinagar Airport."
+                       }
+    },
+    {
+        "id":  6,
+        "name":  "Agra",
+        "state":  "Uttar Pradesh",
+        "category":  "Heritage",
+        "image":  "agra",
+        "price":  8999,
+        "description":  "Discover historic Mughal monuments and the magnificent Taj Mahal.",
+        "attractions":  [
+                            "Taj Mahal",
+                            "Agra Fort",
+                            "Mehtab Bagh",
+                            "Fatehpur Sikri"
+                        ],
+        "activities":  [
+                           "Heritage Tours",
+                           "Photography",
+                           "Shopping"
+                       ],
+        "bestTime":  "October to March",
+        "travelInfo":  {
+                           "train":  "Travel to Agra Cantt Railway Station.",
+                           "road":  "Travel from Delhi by bus or car.",
+                           "air":  "Check available flights to Agra Airport."
+                       }
+    }
 ]
