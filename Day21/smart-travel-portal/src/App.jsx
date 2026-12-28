@@ -4,6 +4,7 @@ import { Routes, Route, useLocation } from "react-router-dom";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import LoadingState from "./components/LoadingState";
+import FavoritesProvider from "./components/FavoritesProvider";
 
 import Home from "./pages/Home";
 import DestinationDetails from "./pages/DestinationDetails";
@@ -11,7 +12,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 
-// Lazy loading of page components
+// Lazy loading
 
 const Destinations = lazy(() =>
   import("./pages/Destinations")
@@ -29,14 +30,13 @@ function App() {
 
   const { pathname, search } = useLocation();
 
-  // Scroll to top when navigation changes
-
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname, search]);
 
   return (
-    <>
+
+    <FavoritesProvider>
 
       <Header />
 
@@ -46,10 +46,7 @@ function App() {
 
           <Routes>
 
-            <Route
-              path="/"
-              element={<Home />}
-            />
+            <Route path="/" element={<Home />} />
 
             <Route
               path="/destinations"
@@ -94,8 +91,10 @@ function App() {
 
       <Footer />
 
-    </>
+    </FavoritesProvider>
+
   );
+
 }
 
 export default App;

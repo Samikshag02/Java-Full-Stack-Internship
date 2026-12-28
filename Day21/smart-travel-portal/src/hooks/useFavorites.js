@@ -1,44 +1,18 @@
-import { useState, useEffect } from "react";
+import { createContext, useContext } from "react";
+
+export const FavoritesContext = createContext(null);
 
 function useFavorites() {
 
-  const [favorites, setFavorites] = useState(() => {
-    try {
-      const saved = localStorage.getItem("travelFavorites");
-      const data = saved ? JSON.parse(saved) : [];
+  const context = useContext(FavoritesContext);
 
-      return Array.isArray(data) ? data : [];
-    } catch {
-      return [];
-    }
-  });
-
-  useEffect(() => {
-    localStorage.setItem(
-      "travelFavorites",
-      JSON.stringify(favorites)
+  if (!context) {
+    throw new Error(
+      "useFavorites must be used inside FavoritesProvider"
     );
-  }, [favorites]);
-
-  function toggleFavorite(id) {
-
-    setFavorites((previous) =>
-      previous.includes(id)
-        ? previous.filter((item) => item !== id)
-        : [...previous, id]
-    );
-
   }
 
-  function isFavorite(id) {
-    return favorites.includes(id);
-  }
-
-  return {
-    favorites,
-    toggleFavorite,
-    isFavorite
-  };
+  return context;
 }
 
 export default useFavorites;
