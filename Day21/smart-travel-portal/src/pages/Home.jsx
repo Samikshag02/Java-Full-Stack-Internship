@@ -1,60 +1,51 @@
 import { Link } from "react-router-dom";
-import "../styles/Home.css";
+
+import SummaryCards from "../components/SummaryCards";
+import CategoryCard from "../components/CategoryCard";
+import DestinationCard from "../components/DestinationCard";
+import TourPackageCard from "../components/TourPackageCard";
+
+import useFavorites from "../hooks/useFavorites";
+
+import destinations from "../data/destinations.json";
+import packages from "../data/packages.json";
+import destinationImages from "../data/destinationImages";
 
 import hero from "../assets/hero.jpg";
-import goa from "../assets/goa.jpeg";
-import manali from "../assets/manali.jpeg";
-import jaipur from "../assets/jaipur.jpeg";
-import kerala from "../assets/kerala.jpeg";
-import kashmir from "../assets/kashmir.jpeg";
-import agra from "../assets/agra.jpeg";
 
-const destinations = [
-  {
-    id: 1,
-    name: "Goa",
-    state: "Goa",
-    description: "Beautiful beaches and vibrant nightlife.",
-    image: goa
-  },
-  {
-    id: 2,
-    name: "Manali",
-    state: "Himachal Pradesh",
-    description: "Snow-covered mountains and exciting adventures.",
-    image: manali
-  },
-  {
-    id: 3,
-    name: "Jaipur",
-    state: "Rajasthan",
-    description: "Royal palaces, forts and colourful traditions.",
-    image: jaipur
-  },
-  {
-    id: 4,
-    name: "Munnar",
-    state: "Kerala",
-    description: "Peaceful hills and beautiful tea plantations.",
-    image: kerala
-  },
-  {
-    id: 5,
-    name: "Kashmir",
-    state: "Jammu and Kashmir",
-    description: "Breathtaking valleys, lakes and mountains.",
-    image: kashmir
-  },
-  {
-    id: 6,
-    name: "Agra",
-    state: "Uttar Pradesh",
-    description: "Discover the magnificent Taj Mahal.",
-    image: agra
-  }
-];
+import "../styles/Home.css";
+import "../styles/Dashboard.css";
 
 function Home() {
+
+  const {
+    favorites,
+    toggleFavorite,
+    isFavorite
+  } = useFavorites();
+
+  // Featured destinations and packages
+
+  const featuredDestinations = destinations.slice(0, 6);
+
+  const featuredPackages = packages.slice(0, 3);
+
+  // Generate unique categories from JSON data
+
+  const categories = [
+    ...new Set(
+      destinations.map(
+        (destination) => destination.category
+      )
+    )
+  ];
+
+  // Count saved destinations
+
+  const totalFavorites = destinations.filter(
+    (destination) => favorites.includes(destination.id)
+  ).length;
+
   return (
     <>
 
@@ -69,6 +60,7 @@ function Home() {
           ), url(${hero})`
         }}
       >
+
         <div className="hero-content">
 
           <span className="hero-tag">
@@ -81,82 +73,186 @@ function Home() {
           </h1>
 
           <p>
-            Explore breathtaking landscapes, historic monuments,
-            peaceful beaches and unforgettable travel experiences.
+            Explore breathtaking landscapes,
+            historic monuments, peaceful beaches
+            and unforgettable travel experiences.
           </p>
 
           <div className="hero-buttons">
 
-            <Link to="/destinations" className="primary-btn">
+            <Link
+              to="/destinations"
+              className="primary-btn"
+            >
               Explore Destinations
             </Link>
 
-            <Link to="/packages" className="secondary-btn">
+            <Link
+              to="/packages"
+              className="secondary-btn"
+            >
               View Tour Packages
             </Link>
 
           </div>
 
         </div>
+
       </section>
 
-      {/* Popular Destinations */}
+      {/* Dynamic Dashboard Summary */}
+
+      <SummaryCards
+
+        totalDestinations={destinations.length}
+
+        totalPackages={packages.length}
+
+        totalFavorites={totalFavorites}
+
+      />
+
+      {/* Explore by Category */}
+
+      <section className="categories-section">
+
+        <div className="section-heading">
+
+          <h2>Explore by Category</h2>
+
+          <p>
+            Discover destinations that match
+            your travel interests.
+          </p>
+
+        </div>
+
+        <div className="category-grid">
+
+          {categories.map((category) => {
+
+            const categoryDestinations =
+              destinations.filter(
+                (destination) =>
+                  destination.category === category
+              );
+
+            const firstDestination =
+              categoryDestinations[0];
+
+            return (
+
+              <CategoryCard
+
+                key={category}
+
+                category={category}
+
+                image={
+                  destinationImages[
+                    firstDestination.image
+                  ]
+                }
+
+                destinationCount={
+                  categoryDestinations.length
+                }
+
+              />
+
+            );
+
+          })}
+
+        </div>
+
+      </section>
+
+      {/* Featured Destinations */}
 
       <section className="destinations-section">
 
         <div className="section-heading">
-          <h2>Popular Destinations</h2>
+
+          <h2>Featured Destinations</h2>
 
           <p>
-            Discover some of India's most beautiful places.
+            Discover some of India's most
+            beautiful places.
           </p>
+
         </div>
 
         <div className="destination-grid">
 
-          {destinations.map((destination) => (
+          {featuredDestinations.map((destination) => (
 
-            <article
-              className="destination-card"
+            <DestinationCard
+
               key={destination.id}
-            >
 
-              <div className="destination-image">
-                <img
-                  src={destination.image}
-                  alt={destination.name}
-                />
-              </div>
+              destination={destination}
 
-              <div className="destination-content">
+              isFavorite={isFavorite(destination.id)}
 
-                <span className="destination-state">
-                  📍 {destination.state}
-                </span>
+              onToggleFavorite={toggleFavorite}
 
-                <h3>{destination.name}</h3>
-
-                <p>{destination.description}</p>
-
-               <Link
-  to={`/destinations/${destination.id}`}
-  className="explore-link"
->
-  Explore Destination →
-</Link>
-
-              </div>
-
-            </article>
+            />
 
           ))}
 
         </div>
 
         <div className="view-all">
-          <Link to="/destinations" className="primary-btn">
+
+          <Link
+            to="/destinations"
+            className="primary-btn"
+          >
             View All Destinations
           </Link>
+
+        </div>
+
+      </section>
+
+      {/* Popular Tour Packages */}
+
+      <section className="home-packages-section">
+
+        <div className="section-heading">
+
+          <h2>Popular Tour Packages</h2>
+
+          <p>
+            Explore featured travel packages
+            and discover your next adventure.
+          </p>
+
+        </div>
+
+        <div className="packages-grid">
+
+          {featuredPackages.map((tour) => (
+
+            <TourPackageCard
+              key={tour.id}
+              tour={tour}
+            />
+
+          ))}
+
+        </div>
+
+        <div className="view-all">
+
+          <Link
+            to="/packages"
+            className="primary-btn"
+          >
+            View All Tour Packages
+          </Link>
+
         </div>
 
       </section>
@@ -166,73 +262,96 @@ function Home() {
       <section className="features-section">
 
         <div className="section-heading">
+
           <h2>Why Explore India?</h2>
 
           <p>
             Plan your next adventure with confidence.
           </p>
+
         </div>
 
         <div className="features-grid">
 
           <div className="feature-card">
+
             <span>🌍</span>
+
             <h3>Diverse Destinations</h3>
+
             <p>
-              Explore mountains, beaches, heritage sites
-              and beautiful landscapes.
+              Explore mountains, beaches, heritage
+              sites and beautiful landscapes.
             </p>
+
           </div>
 
           <div className="feature-card">
+
             <span>🎒</span>
+
             <h3>Tour Packages</h3>
+
             <p>
-              Browse travel packages based on your
-              interests and preferences.
+              Browse travel packages based on
+              your interests and preferences.
             </p>
+
           </div>
 
           <div className="feature-card">
+
             <span>❤️</span>
+
             <h3>Save Favorites</h3>
+
             <p>
               Keep your favourite destinations
               together for future travel planning.
             </p>
+
           </div>
 
           <div className="feature-card">
+
             <span>💬</span>
+
             <h3>Travel Inquiries</h3>
+
             <p>
-              Submit your travel questions through
-              our inquiry form.
+              Enter your travel requirements
+              through our inquiry form.
             </p>
+
           </div>
 
         </div>
 
       </section>
 
-      {/* Call to Action */}
+      {/* Promotional Call to Action */}
 
       <section className="travel-cta">
 
         <h2>Ready for Your Next Adventure?</h2>
 
         <p>
-          Start exploring incredible destinations across India.
+          Start planning your journey and explore
+          incredible destinations across India.
         </p>
 
-        <Link to="/destinations" className="cta-button">
-          Start Exploring
+        <Link
+          to="/contact"
+          className="cta-button"
+        >
+          Plan Your Trip →
         </Link>
 
       </section>
 
     </>
   );
+
 }
 
 export default Home;
